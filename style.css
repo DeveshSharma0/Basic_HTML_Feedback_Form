@@ -1,0 +1,14 @@
+.feedback{
+    text-align: center;
+    background-color: rgb(15, 171, 182);
+    color: rgb(4, 8, 9);
+    box-sizing: border-box;
+}
+
+form{
+    background-color: aqua;
+}
+
+.section1{
+    text-align: center;
+}
